@@ -13,7 +13,7 @@ hl.config({
 		resize_on_border = false,
 		allow_tearing = true,
 
-		layout = "dwindle",
+		layout = "master",
 	},
 
 	decoration = {

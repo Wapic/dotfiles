@@ -18,7 +18,7 @@ hl.bind(mainMod .. "+SHIFT+SPACE", hl.dsp.window.float({ action = toggle }))
 hl.bind(mainMod .. "+G", hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. "+F", hl.dsp.window.fullscreen({ action = toggle }))
 hl.bind(mainMod .. "+SHIFT+L", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
-hl.bind("ALT+TAB", hl.dsp.window.cycle_next())
+hl.bind("ALT+TAB", hl.dsp.layout("cyclenext"))
 
 -- Screenshots --
 hl.bind("Print", hl.dsp.exec_cmd("grim $(xdg-user-dir PICTURES)/Screenshots/$(date +'%s_grim.png')"))
